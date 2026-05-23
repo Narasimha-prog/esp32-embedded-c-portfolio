@@ -1,0 +1,18 @@
+cat << 'EOF' > .gitignore
+# Global pattern match: Ignore any folder named build anywhere in the repo
+**/build/
+**/sdkconfig
+**/sdkconfig.old
+**/dependencies.lock
+
+# Ignore VS Code and editor footprints globally
+**/.vscode/
+**/.history/
+**/.clangd
+**/*.log
+
+# Ignore environment/toolchain footprints
+**/.espressif/
+**/venv/
+**/.env
+EOF
